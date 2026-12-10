@@ -1,211 +1,58 @@
-<h1 align="center">Yo, I'm Miras Ibrayev 👋</h1>
+<h1 align="center">Hi, I'm Miras Ibrayev 👋</h1>
 
 <p align="center">
-  <b>Backend Developer • AI Engineer • Information Systems Student</b>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=700&center=true&vCenter=true&width=700&lines=Building+clean+backend+systems;Automating+real-world+problems+with+AI;Learning+fast.+Shipping+faster.;Django+%7C+FastAPI+%7C+PostgreSQL+%7C+AI" alt="Typing SVG" />
+  <b>Backend & AI engineer · Information Systems @ KBTU ('28) · ICPC quarter-finalist</b><br/>
+  Almaty, Kazakhstan
 </p>
 
 <p align="center">
-  <a href="mailto:miras.ibraev.10@mail.ru">
-    <img src="https://img.shields.io/badge/Email-miras.ibraev.10%40mail.ru-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://t.me/miras_pptx">
-    <img src="https://img.shields.io/badge/Telegram-%40miras__pptx-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/miras-ibrayev-119003375/">
-    <img src="https://img.shields.io/badge/LinkedIn-Miras%20Ibrayev-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://portfolio-flame-zeta-2yjqmd57bc.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/miras-ibrayev-119003375/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://t.me/miras_pptx"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="mailto:miras.ibraev.10@mail.ru"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
----
+I build backend systems and AI-powered tools that solve real problems: APIs, bots, automation and data pipelines. I'm currently a **Web Developer at Amorix** and a **Software Engineer at RobolabsAI**, while studying Information Systems at Kazakh-British Technical University.
 
-## 🧑‍💻 About Me
+## 🚀 Featured projects
 
-I'm **Miras Ibrayev**, an aspiring **Backend Developer** and **AI Engineer** from **Almaty, Kazakhstan**.
+| Project | What it is | Stack |
+|---|---|---|
+| **[django-rbac-auth](https://github.com/SsToRR/django-rbac-auth)** | Auth and authorization system built from scratch: JWT with server-side session revocation, RBAC plus direct permissions with `own`/`global` scopes, audit log | Django · DRF · PostgreSQL · Docker |
+| **[BIS](https://github.com/SsToRR/BIS)** · [live](https://bis-ashy-phi.vercel.app) | Campus social network: profiles, photo feed, follows, notifications, search, in English, Kazakh and Russian | Node.js · PostgreSQL (Neon) · Vercel |
+| **[arqa](https://github.com/SsToRR/arqa)** · [live](https://arqa-one.vercel.app) | Shift journal for a taxi driver with idempotent writes, `Decimal` money math and time-zone-correct reporting | FastAPI · SQLAlchemy · Pytest · CI |
+| **[HourlyBot](https://github.com/SsToRR/HourlyBot)** | Microsoft Teams bot that checks in on users every 30 minutes and sends an AI summary of their day | Django · Celery · Redis · PostgreSQL · OpenAI |
+| **[2GisParser](https://github.com/SsToRR/2GisParser)** | Web app that collects business data from 2GIS links, with live WebSocket progress and CSV export | FastAPI · Selenium · WebSocket |
+| **[Outfitify](https://github.com/SsToRR/Outfitify)** | Telegram bot that catalogs your wardrobe from photos and suggests outfits | Python · OpenAI · Telegram API |
+| **[fighttrack](https://github.com/SsToRR/fighttrack)** | Sparring matchmaking and rating app for combat sports (team project) | Angular 18 · DRF · JWT |
+| **[portfolio](https://github.com/SsToRR/portfolio)** · [live](https://portfolio-flame-zeta-2yjqmd57bc.vercel.app) | Interactive portfolio designed as a service diagram, no dependencies | HTML · CSS · JS |
 
-I enjoy building products that are not just “working”, but actually useful: clean APIs, automation tools, bots, AI-powered systems, dashboards, and backend services that solve real problems.
+## 🛠️ Tech stack
 
-Currently, I’m studying **Information Systems at Kazakh-British Technical University**, while also working on real commercial and AI-related projects.
-
-```python
-class MirasIbrayev:
-    def __init__(self):
-        self.location = "Almaty, Kazakhstan"
-        self.education = "B.Sc. Information Systems, KBTU"
-        self.focus = ["Backend Development", "AI Engineering", "Automation"]
-        self.current_roles = [
-            "Web Developer @ Amorix",
-            "Software Engineer @ RobolabsAI"
-        ]
-        self.goal = "Build software that solves real problems"
-
-    def currently_learning(self):
-        return ["System Design", "AI Agents", "Production Backend", "Clean Architecture"]
-```
-
----
-
-## 🚀 What I Do
-
-- 🧠 Build **AI-powered automation tools**
-- ⚙️ Develop backend systems with **Django, FastAPI, PostgreSQL**
-- 🤖 Create **Telegram bots** and **Microsoft Teams bots**
-- 📊 Work with **data analysis, scraping, and data mining**
-- 🏗️ Design REST APIs, databases, admin panels, and dashboards
-- 🧩 Solve algorithmic problems and practice competitive programming
-- 🌐 Build web apps with modern frontend and backend stacks
-
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/C++-111827?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
-  <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/DRF-7A1E1E?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED" />
-  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/Figma-111827?style=for-the-badge&logo=figma&logoColor=F24E1E" />
-  <img src="https://img.shields.io/badge/Photoshop-111827?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" />
-</p>
-
----
-
-## 🧠 Core Skills
-
-```txt
-Backend Development     █████████░  90%
-Python                  █████████░  90%
-Django / DRF            ████████░░  80%
-FastAPI                 ████████░░  80%
-PostgreSQL              ████████░░  80%
-Docker                  ███████░░░  70%
-AI Automation           ████████░░  80%
-Frontend                ██████░░░░  60%
-Algorithms              ████████░░  80%
-```
-
----
-
-## 📌 Featured Areas
-
-### 🤖 AI & Automation
-
-I like building systems where AI helps people save time, automate routine work, analyze information, and make better decisions.
-
-### ⚙️ Backend Engineering
-
-I focus on clean architecture, reliable APIs, database design, authentication, admin panels, and scalable backend logic.
-
-### 📊 Data & Mining
-
-I have experience with scraping, cleaning data, working with databases, and building tools for analysis and reporting.
-
-### 🧩 Algorithms
-
-I enjoy solving problems, improving logical thinking, and writing efficient solutions.
-
----
+**Languages:** Python · C++ · JavaScript/TypeScript · SQL · Java<br/>
+**Backend:** Django · DRF · FastAPI · Celery · Node.js<br/>
+**Data and infrastructure:** PostgreSQL · SQLite · Redis · Docker · Vercel · GitHub Actions<br/>
+**AI:** OpenAI API · Groq · LLM-powered bots and automation<br/>
+**Frontend:** Angular · React · HTML/CSS
 
 ## 🏆 Highlights
 
-- 🥉 Multiple medals in Informatics Olympiads
-- 🧠 ICPC quarter-finalist
+- 🧠 **ICPC** quarter-finalist
+- 🥉 Multiple medals in informatics olympiads
 - 🥉 Hackathon prize winner
-- 🚀 Built AI/security and automation projects
 - 📚 IELTS 7.5
-- 🎓 Studying Information Systems at KBTU
-- 💼 Working on real web, AI, and software projects
 
----
+## 🎓 Education
 
-## 📚 Education
-
-**Kazakh-British Technical University**  
-Bachelor’s Degree in **Information Systems**  
-`2024 — 2028`
-
-Relevant coursework:
-
-```txt
-Algorithms & Data Structures
-Databases
-Computer Architecture
-Statistics
-Python
-C++
-ICT
-Software Engineering
-```
-
----
+**Kazakh-British Technical University**, B.Sc. Information Systems (2024–2028)<br/>
+Coursework: Algorithms & Data Structures · Databases · Computer Architecture · Software Engineering · Statistics · Computer Vision
 
 ## 🌍 Languages
 
-| Language | Level |
-|---|---|
-| Kazakh | Native |
-| Russian | Fluent |
-| English | IELTS 7.5 |
+Kazakh (native) · Russian (fluent) · English (IELTS 7.5)
 
----
+## 🧭 Currently
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SsToRR&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SsToRR&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SsToRR&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🧭 Current Focus
-
-```txt
-> Becoming stronger in backend architecture
-> Building AI-powered products
-> Improving system design skills
-> Shipping real-world projects
-> Preparing for strong software engineering opportunities
-```
-
----
-
-## 📫 Contact Me
-
-<p align="left">
-  📍 <b>Almaty, Kazakhstan</b> <br/>
-  📧 <b>Email:</b> miras.ibraev.10@mail.ru <br/>
-  💬 <b>Telegram:</b> <a href="https://t.me/miras_pptx">@miras_pptx</a> <br/>
-  🔗 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/miras-ibrayev-119003375/">Miras Ibrayev</a>
-</p>
-
----
-
-<p align="center">
-  <i>“Clean code, useful products, real impact.”</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+- Building AI-powered products
+- Going deeper into system design and production backend architecture
+- Preparing for strong software engineering opportunities
