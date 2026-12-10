@@ -13,7 +13,7 @@
   <a href="mailto:miras.ibraev.10@mail.ru"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-I build backend systems and AI-powered tools that solve real problems: APIs, bots, automation and data pipelines. I'm currently a **Web Developer at Amorix** and a **Software Engineer at RobolabsAI**, while studying Information Systems at Kazakh-British Technical University.
+I build backend systems and AI-powered tools that solve real problems: APIs, bots, automation and data pipelines. I'm currently a **Backend and AI Engineer at Arqa CC**, while studying Information Systems at Kazakh-British Technical University.
 
 ## 🚀 Featured projects
 
