@@ -37,8 +37,7 @@ class MirasIbrayev:
         self.education = "B.Sc. Information Systems, KBTU"
         self.focus = ["Backend Development", "AI Engineering", "Automation"]
         self.current_roles = [
-            "Web Developer @ Amorix",
-            "Software Engineer @ RobolabsAI"
+            "Backend and AI Engineer @ Arqa CC"
         ]
         self.goal = "Build software that solves real problems"
 
